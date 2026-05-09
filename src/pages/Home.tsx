@@ -19,7 +19,7 @@ export default function Home() {
     {
       title: "Brow Artistry",
       desc: "PMU Brows · Lamination · Shaping",
-      image: "https://i.imgur.com/1pY1MVj.jpg",
+      image: "https://cdn1.treatwell.net/images/view/v2.i8303609.w1280.h800.x8AD03C6A/",
       tag: "Trending"
     }
   ];

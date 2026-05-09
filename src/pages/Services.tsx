@@ -17,7 +17,7 @@ const serviceCategories = [
     id: "brows",
     category: "Brow Artistry",
     description: "Every face is a canvas. We frame your features with precision brow artistry, from long-lasting PMU to elegant lamination.",
-    image: "https://i.imgur.com/1pY1MVj.jpg",
+    image: "https://cdn1.treatwell.net/images/view/v2.i8303609.w1280.h800.x8AD03C6A/",
     services: [
       { name: "PMU Brows", price: "R1250 - R1750", time: "180 min" },
       { name: "Brow Lamination", price: "R450", time: "60 min" },
