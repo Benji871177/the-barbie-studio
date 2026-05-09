@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Great+Vibes&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-script: "Great Vibes", cursive;
+  
+  --color-brand-pink: #D81B60;
+  --color-brand-blush: #FFF0F5;
+  --color-brand-deep: #AD1457;
+  --color-brand-black: #111111;
+}
+
+@layer base {
+  body {
+    @apply font-sans antialiased bg-white text-brand-black;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+.premium-gradient {
+  background: linear-gradient(135deg, #FFFFFF 0%, #FFF0F3 100%);
+}
+
+.text-gold {
+  color: #C5A059;
+}
+
+.glass-nav {
+  @apply backdrop-blur-md bg-white/80 border-b border-brand-blush;
+}
